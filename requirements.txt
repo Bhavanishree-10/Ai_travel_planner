@@ -1,0 +1,4 @@
+streamlit
+google-genai
+# Specify a stable pyarrow version known to have pre-built wheels
+pyarrow==15.0.2
